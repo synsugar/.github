@@ -45,6 +45,3 @@ We work with a lot of the latest and greatest tools
   <a href="https://mistral.ai/"><img src="/profile/imgs/Mistral.png" alt="Mistral" title="Mistral" width="64"></a>
   <a href="https://claude.ai//"><img src="/profile/imgs/Claude.png" alt="Claude" title="Claude" width="64"></a>
 </p>
-
-## We are hiring!
-You are looking for a new position as AI or Software Engineer? Visit our [website](https://www.synsugar.ai/) and apply. We are looking forward for your application.
